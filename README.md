@@ -5,7 +5,7 @@ Contents of this mod: New, improved main.scm;
 		      which contains one extra Catalina line not heard on the PC version at least.
 		      New american.gxt file, which contains all the extra text lines that explain the new features and/or changes of the mod.
 
-Installation: just extract all the folders from the archive and paste them to the game's root folder. and replace all files. Remember to backup all of your original files that are to be replaced first.
+INSTALLATION: just extract all the folders from the archive and paste them to the game's root folder. and replace all files. Remember to backup all of your original files that are to be replaced first.
 
 Features of most of the SCM changes done by this mod: 
  -replaced the Reefer that spawns at the jetty of Asuka's condo after 'Last Requests' with the Ghost and made it spawn after 'Gone Fishing'.
