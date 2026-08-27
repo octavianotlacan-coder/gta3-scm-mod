@@ -1,4 +1,4 @@
-# gta3-scm-mod
+# GTA 3 SCM improvements+other fixes v1.0
 GTA 3 SCM improvements+other fixes v1.0
 Contents of this mod: New, improved main.scm;
 		      2 audio files: 1 for Under Surveillance, which contains Asuka's lines from the PS2 version, in which she mentions the Mafia instead of the Feds and one from the Exchange, also from the PS2 version, 
