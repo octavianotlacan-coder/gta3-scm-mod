@@ -10,15 +10,23 @@ INSTALLATION: just extract all the folders from the archive and paste them to th
 
 Features of most of the SCM changes done by this mod: 
  -replaced the Reefer that spawns at the jetty of Asuka's condo after 'Last Requests' with the Ghost and made it spawn after 'Gone Fishing'.
+ 
  -added Mr Whoopee spawn point in front of one of the hidden garages near Portland Harbor's main entrance.
+ 
  -replaced one of the Coaches at the Trenton Bus terminal with a Bus.
+ 
  -added checkpoint system for Paramedic side mission for every 4 levels done.(level 4, level 8).
+ 
  -reduced the required number of fares needed to complete the 'Taxi Driver' side-mission from 100 to 50.
- -locked maximum wanted level to 0 during 'Vigilante' side mission, so the player doesn't have to be bothered by gaining high wanted levels when doing basically voluntary Police work. That makes getting a new cop car harder if you lost
- the one you were driving, but them's the brakes.
+ 
+ -locked maximum wanted level to 0 during 'Vigilante' side mission, so the player doesn't have to be bothered by gaining high wanted levels when doing basically voluntary Police work. That makes getting a new cop car harder if you lost the one you were driving, but them's the brakes.
+ 
  -added unused pager message for Marty Chonks' missions ater 'Drive Misty for me'.
+ 
  -added sprite and map marker for Marty Chonks' missions, plus wrong time message when approaching the phone outside the 09:00-19:00 time frame.
+ 
  -added check for 'Last Requests', which checks if Luigi and Joey's missions were done before starting the mission, preventing first instance of softlock from 100% completion.
+ 
  -made Mafia members carry Uzi's instead of shotguns for 'Turismo' and 'I scream, you scream' in case 'Sayonara Salvatore' was done beforehand.
  -made the Rumpo used by the player in 'Big'n Veiny' bulletproof, in order to avoid failing the mission randomly because of hostile Gangs. (i.e Mafia after Sayonara Salvatore, or Triads after 'Trial by fire').
  -the mission 'Papparazzi Purge' now completes itself if the reporter was successfully sniped while in his boat, if the 'Breakable windshields' mod is used.
