@@ -45,6 +45,8 @@ Features of most of the SCM changes done by this mod:
  
  -added 100% completion check system, plus rewards for doing all the required 100% tasks. The rewards are double health for all vehicles driven by the player and infinite ammo for all weapons.
 
+ -added back the south area ped group (it now serves the Bedford Point and Torrington areas). It contains the unused business peds in it: b_wom2, b_wom3, b_man2 (used as Marty Chonks ped model in "Her Lover"). 
+
 DISCLAIMER: This is my first ever mod, so if anything didn't go as planned I apologise. If there is an issue, be sure to point it out in the mod's bugs section on Github. Also, regarding the installation, it is very simple, so if you
 did something wrong and the mod doesn't work as it should, be sure to read the installation carefully again. The mod was tested only for the 1.0 version, but it should work fine on all other versions aswell. I also recommend you to get 
 the latest version of SilentPatch available, as it works well with it included. I won't include the patch myself as it might have been changed to a different version, if you are playing this mod years later. (after 2030 or something).
